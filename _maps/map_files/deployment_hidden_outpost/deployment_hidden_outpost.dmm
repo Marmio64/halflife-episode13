@@ -176,6 +176,7 @@
 /obj/structure/closet/halflife{
 	anchored = 1
 	},
+/obj/item/storage/halflife/hand_box/cookie,
 /turf/open/floor/plating/indoor/woodc/fancy,
 /area/halflife/indoors/sewer/hidden/bunker)
 "iO" = (
@@ -206,6 +207,10 @@
 /obj/structure/halflife/fence/wire/barb,
 /turf/open/floor/plating/ground/dirt,
 /area/halflife/indoors/sewer/hidden/outside_forest)
+"lo" = (
+/obj/structure/halflife/tank,
+/turf/open/floor/plating/ground/grass,
+/area/halflife/indoors/sewer/hidden/outside_forest)
 "lp" = (
 /obj/effect/decal/cleanable/blood/gibs/down{
 	pixel_x = 0;
@@ -226,6 +231,10 @@
 /obj/machinery/telecomms/receiver/preset_left/birdstation,
 /turf/open/floor/plating/ground/sidewalk,
 /area/halflife/indoors/sewer/hidden/outside_forest)
+"mq" = (
+/obj/structure/halflife/trash/wood,
+/turf/open/floor/plating/indoor/concrete/bricks,
+/area/halflife/indoors/sewer/hidden/bunker)
 "mu" = (
 /obj/effect/spawner/random/halflife/plant_spawner,
 /turf/open/floor/plating/ground/grass,
@@ -394,6 +403,11 @@
 /obj/structure/bed/halflife/mattress/old,
 /turf/open/floor/plating/indoor/woodc/fancy,
 /area/halflife/indoors/sewer/hidden/bunker)
+"xv" = (
+/obj/structure/table/halflife/metal/alt,
+/obj/structure/halflife/trash/books/pile_alt,
+/turf/open/floor/plating/indoor/sterilesquares,
+/area/halflife/indoors/sewer/hidden/bunker)
 "xZ" = (
 /obj/machinery/door/unpowered/halflife/metal,
 /turf/open/floor/plating/indoor/tile/black,
@@ -419,6 +433,10 @@
 	dir = 1
 	},
 /area/halflife/indoors/sewer/hidden/bunker)
+"AD" = (
+/obj/structure/halflife/trash/garbage/dumpster,
+/turf/open/floor/plating/ground/dirt,
+/area/halflife/indoors/sewer/hidden/outside_forest)
 "AU" = (
 /obj/structure/bed/halflife/bedframe/cot,
 /obj/structure/bed/halflife/mattress/yellowed,
@@ -676,6 +694,10 @@
 /obj/structure/halflife/fence/vertical/wire/east/barb,
 /turf/closed/wall/halflife/concrete/bunker,
 /area/halflife/indoors/sewer/hidden/outside_forest)
+"Ow" = (
+/obj/structure/halflife/tank,
+/turf/open/floor/plating/ground/dirt,
+/area/halflife/indoors/sewer/hidden/outside_forest)
 "OM" = (
 /obj/structure/halflife/trash/papers/three{
 	dir = 8;
@@ -688,6 +710,12 @@
 /obj/effect/landmark/deployments_metrocop,
 /turf/open/floor/plating/ground/grass,
 /area/halflife/indoors/sewer/hidden/spawn_room)
+"Pq" = (
+/obj/structure/halflife/trash/cardboard{
+	dir = 8
+	},
+/turf/open/floor/plating/indoor/concrete,
+/area/halflife/indoors/sewer/hidden/bunker)
 "Qr" = (
 /obj/structure/halflife/storage/large/shelf,
 /turf/open/floor/plating/indoor/concrete/bricks,
@@ -737,6 +765,12 @@
 "RU" = (
 /obj/structure/halflife/barrel/quadruple/red/two,
 /turf/open/floor/plating/ground/grass,
+/area/halflife/indoors/sewer/hidden/outside_forest)
+"Sc" = (
+/obj/structure/halflife/cargotruck{
+	dir = 4
+	},
+/turf/open/floor/plating/ground/sidewalk,
 /area/halflife/indoors/sewer/hidden/outside_forest)
 "Sk" = (
 /obj/effect/decal/cleanable/blood/trails{
@@ -843,6 +877,7 @@
 /area/halflife/indoors/sewer/hidden/outside_forest)
 "XU" = (
 /obj/structure/table/halflife/no_smooth/wood/stand,
+/obj/structure/halflife/trash/books,
 /turf/open/floor/plating/indoor/woodc/fancy,
 /area/halflife/indoors/sewer/hidden/bunker)
 "YR" = (
@@ -2119,7 +2154,7 @@ Xz
 qM
 Vk
 gC
-Oa
+mq
 Oa
 Oa
 Oa
@@ -2364,7 +2399,7 @@ Oa
 Oa
 Oa
 Oa
-cE
+Pq
 Vk
 nX
 UA
@@ -3144,7 +3179,7 @@ Oa
 cE
 av
 Vk
-dJ
+Xz
 gi
 Eu
 gi
@@ -3221,8 +3256,8 @@ Oa
 cE
 av
 Vk
-dJ
-dJ
+AD
+Xz
 dJ
 dJ
 gi
@@ -4313,7 +4348,7 @@ gi
 iO
 CC
 CC
-CC
+Sc
 dJ
 gi
 In
@@ -4849,7 +4884,7 @@ dJ
 Eu
 dJ
 gi
-dJ
+Ow
 dJ
 MG
 gi
@@ -4926,7 +4961,7 @@ dJ
 gi
 gi
 gi
-gi
+lo
 gi
 gi
 gi
@@ -5003,7 +5038,7 @@ gi
 gi
 gi
 gi
-dJ
+Ow
 dJ
 gi
 gi
@@ -5126,7 +5161,7 @@ Do
 Vp
 Vp
 Vp
-Vp
+Un
 Vk
 Wd
 Vp
@@ -5203,7 +5238,7 @@ Vp
 Vp
 Vp
 Vp
-Vp
+Un
 Vk
 Wd
 Vp
@@ -5436,7 +5471,7 @@ Vp
 Vp
 Vp
 Vp
-Wd
+xv
 Wd
 Vp
 Vp

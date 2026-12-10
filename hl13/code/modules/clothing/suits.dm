@@ -473,7 +473,7 @@
 	blood_overlay_type = "armor"
 
 /obj/item/clothing/suit/armor/halflife/kevlar/fast
-	slowdown = -0.35
+	slowdown = -0.4
 
 /obj/item/clothing/suit/armor/halflife/kevlar/bdu
 	name = "\improper BDU pouches"

@@ -24,6 +24,7 @@
 	wound_bonus = 5
 	bare_wound_bonus = 10
 	tool_behaviour = TOOL_KNIFE
+	can_parry = TRUE //hl13 edit
 
 /datum/armor/item_knife
 	fire = 50
@@ -132,7 +133,6 @@
 	attack_verb_simple = list("slash", "stab", "slice", "tear", "lacerate", "rip", "cut")
 	slot_flags = ITEM_SLOT_MASK
 
-	can_parry = TRUE //hl13 edit
 	wdefense = 1 //hl13 edit
 
 /obj/item/knife/combat/weak

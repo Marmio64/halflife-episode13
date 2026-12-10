@@ -338,12 +338,34 @@
 	time = 5 SECONDS
 	category = CAT_WEAPON_MELEE
 
+/datum/crafting_recipe/crowbar
+	name = "Crowbar"
+	result = /obj/item/crowbar/large
+	reqs = list(
+		/obj/item/stack/sheet/iron = 12,
+	)
+	time = 25 SECONDS
+	tool_behaviors = list(TOOL_WELDER)
+	category = CAT_WEAPON_MELEE
+	crafting_interface = CRAFTING_BENCH_WEAPONS | CRAFTING_BENCH_GENERAL
+
 //Cheap basic weapon, though needs a crafting bench
 /datum/crafting_recipe/tireiron
 	name = "Tire Iron"
 	result = /obj/item/melee/tireiron
 	reqs = list(
 		/obj/item/stack/sheet/scrap_metal = 8,
+	)
+	time = 8 SECONDS
+	category = CAT_WEAPON_MELEE
+	crafting_interface = CRAFTING_BENCH_WEAPONS | CRAFTING_BENCH_GENERAL
+
+//Cheap basic weapon, though needs a crafting bench
+/datum/crafting_recipe/scrapknife
+	name = "Scrap Knife"
+	result = /obj/item/knife/scrapknife
+	reqs = list(
+		/obj/item/stack/sheet/scrap_metal = 6,
 	)
 	time = 8 SECONDS
 	category = CAT_WEAPON_MELEE
@@ -402,6 +424,8 @@
 	tool_behaviors = list(TOOL_WELDER)
 	category = CAT_WEAPON_MELEE
 	crafting_flags = CRAFT_CHECK_DENSITY | CRAFT_MUST_BE_LEARNED
+
+//////////////////////////////////////////////////////////////////////////////
 
 /datum/crafting_recipe/shotgunammobox
 	name = "Shotgun Ammo Box"

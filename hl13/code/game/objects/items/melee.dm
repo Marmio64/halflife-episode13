@@ -72,6 +72,16 @@
 	attack_verb_continuous = list("attacks", "bashes", "strikes", "smashes")
 	attack_verb_simple = list("attack", "bash", "strik", "smash")
 
+/obj/item/knife/scrapknife
+	name = "scrap knife"
+	desc = "A crude knife made of scrap metal. Good enough for cutting and stabbing, though a proper knife would be even better."
+	force = 15
+	icon = 'hl13/icons/obj/melee.dmi'
+	icon_state = "scrapknife"
+	inhand_icon_state = "tribal_knife"
+	lefthand_file = 'hl13/icons/mob/inhands/melee_inhand_left.dmi'
+	righthand_file = 'hl13/icons/mob/inhands/melee_inhand_right.dmi'
+
 //spears
 /obj/item/spear/halflife
 	icon = 'hl13/icons/obj/melee.dmi'

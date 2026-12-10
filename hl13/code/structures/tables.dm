@@ -156,6 +156,9 @@
 	max_integrity = 300
 	frame = /obj/item/stack/sheet/iron
 
+/obj/structure/table/halflife/no_smooth/large/metal/add_debris_element()
+	AddElement(/datum/element/debris, DEBRIS_SPARKS, -15, 8, 1)
+
 /obj/structure/table/halflife/no_smooth/large/metal/desk
 	name = "metal desk"
 	desc = "A solid, wide metal table. Nothing about it stands out in particular. It seems like you could store a few things in its drawers."
@@ -221,6 +224,9 @@
 	max_integrity = 200
 	frame = /obj/item/stack/sheet/mineral/wood
 	hl13hit_sounds = SFX_WOODIMPACT
+
+/obj/structure/table/halflife/no_smooth/large/wood/add_debris_element()
+	AddElement(/datum/element/debris, DEBRIS_WOOD, -15, 8, 1)
 
 /obj/structure/table/halflife/no_smooth/large/wood/square
 	desc = "A large rectangular wood table. Very sturdy."

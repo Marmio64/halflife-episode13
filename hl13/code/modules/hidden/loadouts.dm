@@ -29,6 +29,7 @@
 /datum/outfit/deployment_loadout/hidden/combine
 	faction = COMBINE_DEPLOYMENT_FACTION
 	id = /obj/item/card/id/combine_tdm
+	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 //The defender, shotgunners specialize in demolishing the hidden if they dare get close to them.
 //While their armor won't help to stop the hidden's knife, it does help a little bit against their grenades.
@@ -50,7 +51,6 @@
 	suit = /obj/item/clothing/suit/armor/overwatch/red/deathmatch
 
 	ears = /obj/item/radio/headset/civilprotection/deployment
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 	weapon_specialties = WEAPON_CAT_LIGHT | WEAPON_CAT_SHOTGUN
 
@@ -76,7 +76,6 @@
 	belt = /obj/item/storage/belt/civilprotection/riotcop_hidden
 
 	ears = /obj/item/radio/headset/civilprotection/deployment
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 	back = /obj/item/melee/sledgehammer
 
@@ -111,8 +110,6 @@
 	l_pocket = /obj/item/stack/medical/gauze/quik_gauze
 	r_pocket = /obj/item/flashlight/hand_crank
 
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
-
 	weapon_specialties = WEAPON_CAT_SPECIALTY
 
 /datum/outfit/deployment_loadout/hidden/combine/cremator/pre_equip(mob/living/carbon/human/H)
@@ -146,7 +143,6 @@
 	)
 
 	ears = /obj/item/radio/headset/civilprotection/deployment
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 	extra_dex = 4
 
@@ -175,7 +171,6 @@
 	r_pocket = /obj/item/flashlight/hand_crank
 
 	ears = /obj/item/radio/headset/civilprotection/deployment
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 	extra_dex = 4
 
@@ -201,7 +196,6 @@
 	r_pocket = /obj/item/reagent_containers/hypospray/medipen/healthpen
 
 	ears = /obj/item/radio/headset/civilprotection/deployment
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 	belt = /obj/item/gun/ballistic/automatic/pistol/usp
 	suit_store = /obj/item/gun/ballistic/automatic/mp7
@@ -239,7 +233,6 @@
 	r_pocket = /obj/item/reagent_containers/hypospray/medipen/healthpen
 
 	ears = /obj/item/radio/headset/civilprotection/deployment
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 	belt = /obj/item/defibrillator/compact/loaded
 
@@ -286,8 +279,6 @@
 
 	back = /obj/item/storage/backpack/halflife
 	ears = /obj/item/radio/headset/civilprotection/deployment
-
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 	backpack_contents = list(
 		/obj/item/ammo_box/magazine/usp9mm = 3,
@@ -416,8 +407,6 @@
 	back = /obj/item/storage/backpack/halflife
 	ears = /obj/item/radio/headset/civilprotection/deployment
 
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
-
 	backpack_contents = list(
 		/obj/item/reagent_containers/syringe/piercing/hidden_scientist = 10,
 		/obj/item/flashlight/flare/the_hidden = 3,
@@ -445,8 +434,6 @@
 	shoes = /obj/item/clothing/shoes/jackboots/civilprotection
 	mask = /obj/item/clothing/mask/gas/civilprotection/overseer
 	ears = /obj/item/radio/headset/civilprotection/deployment
-
-	combat_music = 'hl13/sound/ambience/bgm/dark_interval_bgm_10.ogg'
 
 	suit_store = /obj/item/gun/ballistic/automatic/pistol/usp
 	back = /obj/item/storage/backpack/halflife/satchel/civilprotection

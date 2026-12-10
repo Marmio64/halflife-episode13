@@ -156,6 +156,9 @@
 	gib_time = 0.8 SECONDS //psychers are better versus groups
 	icon_state = "scrapknife"
 	icon = 'hl13/icons/obj/melee.dmi'
+	inhand_icon_state = "tribal_knife"
+	lefthand_file = 'hl13/icons/mob/inhands/melee_inhand_left.dmi'
+	righthand_file = 'hl13/icons/mob/inhands/melee_inhand_right.dmi'
 
 /obj/item/knife/combat/the_hidden/maniac
 	gib_time = 0.65 SECONDS
@@ -483,7 +486,7 @@
 	aoe_radius = 1
 	max_throw = 3
 
-	cooldown_time = 25 SECONDS
+	cooldown_time = 24 SECONDS
 
 /datum/action/cooldown/spell/aoe/repulse/hidden_brute/cast_on_thing_in_aoe(atom/movable/victim, atom/caster)
 	var/turf/throwtarget = get_edge_target_turf(caster, get_dir(caster, get_step_away(victim, caster)))
@@ -496,7 +499,7 @@
 		if(isliving(victim))
 			var/mob/living/victim_living = victim
 			victim_living.Paralyze(4 SECONDS)
-			victim_living.adjustBruteLoss(100)
+			victim_living.adjustBruteLoss(120)
 			to_chat(victim, span_userdanger("You're slammed into the floor by [caster] with a sickening crunch!"))
 			playsound(get_turf(caster), 'hl13/sound/effects/injury/head_explodie_01.ogg', 80, TRUE, TRUE)
 	else

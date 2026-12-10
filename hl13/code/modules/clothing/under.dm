@@ -266,7 +266,7 @@
 	slowdown = -0.25
 
 /obj/item/clothing/under/combine/grunt/fused/hidden
-	slowdown = -0.35
+	slowdown = -0.4
 
 /obj/item/clothing/under/combine/grunt/fused/victim
 	slowdown = -0.5
