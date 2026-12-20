@@ -21,6 +21,7 @@
 	time = 2 SECONDS
 	category = CAT_MISC
 	crafting_interface = CRAFTING_BENCH_GENERAL
+	int_requirement = 7
 
 /datum/crafting_recipe/medkit_alt
 	name = "Medkit"
@@ -29,6 +30,7 @@
 	time = 2 SECONDS
 	category = CAT_MISC
 	crafting_interface = CRAFTING_BENCH_GENERAL
+	int_requirement = 7
 
 /datum/crafting_recipe/healthpen
 	name = "Healthpen"
@@ -37,6 +39,7 @@
 	time = 3 SECONDS
 	category = CAT_MISC
 	crafting_interface = CRAFTING_BENCH_GENERAL
+	int_requirement = 7
 
 /datum/crafting_recipe/makeshiftbandage
 	name = "Makeshift Bandage"
@@ -71,6 +74,7 @@
 	time = 6 SECONDS
 	category = CAT_TOOLS
 	crafting_interface = CRAFTING_BENCH_GENERAL
+	int_requirement = 7
 
 /datum/crafting_recipe/lockpick
 	name = "Makeshift Lockpick"

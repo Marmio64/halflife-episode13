@@ -306,10 +306,10 @@
 
 /mob/living/proc/stat_to_description(statinput = 10)
 	if(18 < statinput)
-		return "Extraordinary"
+		return span_boldnicegreen("Extraordinary")
 
 	else if(15 < statinput)
-		return "Amazing"
+		return span_nicegreen("Amazing")
 
 	else if(13 < statinput)
 		return "Exceptional"
@@ -327,16 +327,16 @@
 		return "Lower than Average"
 
 	else if(7 < statinput)
-		return "Dwindled"
+		return span_grey("Dwindled")
 
 	else if(5 < statinput)
-		return "Very Poor"
+		return span_danger("Very Poor")
 
 	else if(3 < statinput)
-		return "Terrible"
+		return span_danger("Terrible")
 
 	else if(-INFINITY < statinput)
-		return "Non-existant"
+		return span_danger("Non-existant")
 
 	else
 		return "Unknown"

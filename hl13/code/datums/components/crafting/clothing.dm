@@ -93,7 +93,7 @@
 
 /datum/crafting_recipe/hardened_military_gas_mask_reinforcement
 	name = "Hardened Military Gas Mask (Reinforcement)"
-	desc = "You can use a bit of kevlar in order to reinforce a gas mask, and allow it to provide a bit of armor to you.."
+	desc = "You can use a bit of kevlar in order to reinforce a gas mask, and allow it to provide a bit of armor to you."
 	result = /obj/item/clothing/mask/gas/hl2/military/hardened
 	reqs = list(/obj/item/clothing/mask/gas/hl2 = 1, /obj/item/stack/kevlar = 2)
 
@@ -159,6 +159,16 @@
 	time = 10 SECONDS
 	category = CAT_ARMOR
 	crafting_interface = CRAFTING_BENCH_ARMTAILOR
+
+/datum/crafting_recipe/military_helmet
+	name = "Military helmet"
+	result = /obj/item/clothing/head/helmet/halflife/military
+	reqs = list(/obj/item/stack/kevlar = 3,
+				/obj/item/stack/sheet/iron = 6)
+	time = 10 SECONDS
+	category = CAT_ARMOR
+	crafting_interface = CRAFTING_BENCH_ARMTAILOR
+	int_requirement = 12
 
 //scavenging some kevlar from a vest if you dont need the vest
 /datum/crafting_recipe/rip_apart_vest
@@ -306,8 +316,6 @@
 	category = CAT_CLOTHING
 	crafting_interface = CRAFTING_BENCH_ARMTAILOR
 
-///////////// must be learned stuff ////////////////////
-
 //for goopwalking and decent armor. Available only to geniuses
 /datum/crafting_recipe/makeshift_hazsuit
 	name = "Makeshift Hazard Suit"
@@ -319,4 +327,5 @@
 				/obj/item/stack/sheet/goldingot = 1)
 	time = 10 SECONDS
 	category = CAT_ARMOR
-	crafting_flags = CRAFT_CHECK_DENSITY | CRAFT_MUST_BE_LEARNED
+	crafting_flags = CRAFT_CHECK_DENSITY
+	int_requirement = 15

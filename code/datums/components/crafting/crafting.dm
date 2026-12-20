@@ -434,6 +434,10 @@
 /datum/component/personal_crafting/proc/is_recipe_available(datum/crafting_recipe/recipe, mob/user)
 	if((recipe.crafting_flags & CRAFT_MUST_BE_LEARNED) && !(recipe.type in user?.mind?.learned_recipes)) //User doesn't actually know how to make this.
 		return FALSE
+	if(isliving(user))
+		var/mob/living/living_user = user
+		if((0 < recipe.int_requirement) && (living_user.get_stat_level(STATKEY_INT) < recipe.int_requirement)) //User has less intelligence than the required amount, dont let them craft
+			return FALSE
 	if (recipe.category == CAT_CULT && !IS_CULTIST(user)) // Skip blood cult recipes if not cultist
 		return FALSE
 	return TRUE

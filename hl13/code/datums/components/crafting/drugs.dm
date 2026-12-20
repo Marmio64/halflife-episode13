@@ -5,6 +5,7 @@
 	time = 5 SECONDS
 	category = CAT_MISC
 	crafting_interface = CRAFTING_BENCH_CHEM
+	int_requirement = 7
 
 /datum/crafting_recipe/chope
 	name = "Chope"
@@ -13,6 +14,7 @@
 	time = 5 SECONDS
 	category = CAT_MISC
 	crafting_interface = CRAFTING_BENCH_CHEM
+	int_requirement = 7
 
 /datum/crafting_recipe/antisicknesspills
 	name = "Homebrewed Anti-Sickness Pills"
@@ -21,6 +23,7 @@
 	time = 5 SECONDS
 	category = CAT_MISC
 	crafting_interface = CRAFTING_BENCH_CHEM
+	int_requirement = 7
 
 /datum/crafting_recipe/painbreaker
 	name = "Painbreaker tablets"
@@ -29,3 +32,4 @@
 	time = 5 SECONDS
 	category = CAT_MISC
 	crafting_interface = CRAFTING_BENCH_CHEM
+	int_requirement = 7

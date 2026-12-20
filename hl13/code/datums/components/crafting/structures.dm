@@ -8,6 +8,7 @@
 		        /obj/item/stack/cable_coil = 10)
 	tool_behaviors = list(TOOL_SCREWDRIVER, TOOL_WRENCH, TOOL_WELDER)
 	category = CAT_STRUCTURE
+	int_requirement = 9
 
 /datum/crafting_recipe/rebelturret
 	name = "Rebel Turret Beacon"
@@ -22,6 +23,7 @@
 	steps = list(
 		"Emag the pulse SMG.",
 	)
+	int_requirement = 9
 
 /datum/crafting_recipe/rebelturret/check_requirements(mob/user, list/collected_requirements)
 	var/obj/item/gun/ballistic/automatic/pulsesmg/smg = collected_requirements[/obj/item/gun/ballistic/automatic/pulsesmg][1]
@@ -39,6 +41,7 @@
 		        /obj/item/stack/cable_coil = 10)
 	tool_behaviors = list(TOOL_SCREWDRIVER, TOOL_WRENCH, TOOL_WELDER)
 	category = CAT_STRUCTURE
+	int_requirement = 9
 
 /datum/crafting_recipe/cpforcefield
 	name = "Civil Protection Forcefield"
@@ -50,6 +53,7 @@
 		        /obj/item/stack/cable_coil = 10)
 	tool_behaviors = list(TOOL_SCREWDRIVER, TOOL_WRENCH, TOOL_WELDER)
 	category = CAT_STRUCTURE
+	int_requirement = 9
 
 /datum/crafting_recipe/maintforcefield
 	name = "Engineering/Infestation Control Forcefield"
@@ -61,6 +65,7 @@
 		        /obj/item/stack/cable_coil = 10)
 	tool_behaviors = list(TOOL_SCREWDRIVER, TOOL_WRENCH, TOOL_WELDER)
 	category = CAT_STRUCTURE
+	int_requirement = 9
 
 /datum/crafting_recipe/heavycombinedoor
 	name = "Heavy Combine Door Assembly"
@@ -71,6 +76,7 @@
 		        /obj/item/stack/cable_coil = 5)
 	tool_behaviors = list(TOOL_SCREWDRIVER, TOOL_WRENCH, TOOL_WELDER)
 	category = CAT_STRUCTURE
+	int_requirement = 9
 
 /datum/crafting_recipe/metaldoor
 	name = "Metal Door"

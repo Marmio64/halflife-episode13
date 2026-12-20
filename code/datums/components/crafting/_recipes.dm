@@ -48,6 +48,9 @@
 	// treat this is a flag, so recipes can be shared between (i.e bandages on GENERAL and ARMTAILOR)
 	var/crafting_interface = CRAFTING_BENCH_HANDS
 
+	// Minimum intelligence needed to craft this
+	var/int_requirement = 0
+
 	///crafting_flags var to hold bool values
 	var/crafting_flags = CRAFT_CHECK_DENSITY
 

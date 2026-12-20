@@ -24,10 +24,11 @@
 	reqs = list(/obj/item/stack/sheet/iron = 1,
 				/obj/item/circuitmaterial = 1,
 				/obj/item/light/bulb = 1,
-				/obj/item/stack/cable_coil = 2)
+				/obj/item/stack/cable_coil = 1)
 	time = 4 SECONDS
 	category = CAT_EQUIPMENT
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 6
 
 /datum/crafting_recipe/maglite
 	name = "Maglite"
@@ -35,10 +36,11 @@
 	reqs = list(/obj/item/stack/sheet/iron = 2,
 				/obj/item/circuitmaterial/advanced = 1,
 				/obj/item/light/bulb = 1,
-				/obj/item/stack/cable_coil = 2)
+				/obj/item/stack/cable_coil = 1)
 	time = 4 SECONDS
 	category = CAT_EQUIPMENT
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 6
 
 /datum/crafting_recipe/signaller
 	name = "Signaller Device"
@@ -70,6 +72,7 @@
 	time = 4 SECONDS
 	category = CAT_EQUIPMENT
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 7
 
 /datum/crafting_recipe/circuitchips
 	name = "Circuit Chips"
@@ -81,6 +84,7 @@
 	time = 4 SECONDS
 	category = CAT_ROBOT
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 6
 
 /datum/crafting_recipe/advancedcircuitchips
 	name = "Advanced Circuit Chips"
@@ -92,6 +96,7 @@
 	time = 6 SECONDS
 	category = CAT_ROBOT
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 8
 
 /datum/crafting_recipe/scrap_advcircuitchips
 	name = "Scrap Advanced Circuit Chips"
@@ -148,6 +153,7 @@
 	time = 12 SECONDS
 	category = CAT_ROBOT
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 8
 
 /datum/crafting_recipe/healthscanner
 	name = "Health Scanner"
@@ -158,6 +164,7 @@
 	time = 10 SECONDS
 	category = CAT_EQUIPMENT
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 9
 
 /datum/crafting_recipe/alyxtool
 	name = "Hacking Multitool"
@@ -168,6 +175,7 @@
 	time = 10 SECONDS
 	category = CAT_EQUIPMENT
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 9
 
 /datum/crafting_recipe/musicradio
 	name = "Music Radio"
@@ -177,6 +185,7 @@
 	time = 10 SECONDS
 	category = CAT_MISC
 	crafting_interface = CRAFTING_BENCH_ELECTRIC
+	int_requirement = 6
 
 /datum/crafting_recipe/cablecoil
 	name = "Cable Coil (10x)"
@@ -186,6 +195,7 @@
 	time = 4 SECONDS
 	category = CAT_ROBOT
 	crafting_interface = CRAFTING_BENCH_GENERAL | CRAFTING_BENCH_ELECTRIC
+	int_requirement = 6
 
 /datum/crafting_recipe/strip_cablecoil
 	name = "Strip Copper From Cables"
@@ -194,6 +204,17 @@
 	time = 5 SECONDS
 	category = CAT_ROBOT
 	tool_behaviors = list(TOOL_KNIFE)
+
+/datum/crafting_recipe/alyxtool_frame
+	name = "Broken Hacking Multitool Frame"
+	result = /obj/item/machinepiece/multifunctiontool
+	reqs = list(/obj/item/stack/sheet/iron = 2,
+				/obj/item/circuitmaterial/advanced = 1,
+				/obj/item/stack/cable_coil = 5)
+	time = 10 SECONDS
+	category = CAT_EQUIPMENT
+	crafting_flags = CRAFT_CHECK_DENSITY
+	int_requirement = 15
 
 /////must be learned items /////////////////////////////
 
@@ -206,14 +227,4 @@
 				/obj/item/circuitmaterial = 3)
 	time = 10 SECONDS
 	category = CAT_ROBOT
-	crafting_flags = CRAFT_CHECK_DENSITY | CRAFT_MUST_BE_LEARNED
-
-/datum/crafting_recipe/alyxtool_frame
-	name = "Broken Hacking Multitool Frame"
-	result = /obj/item/machinepiece/multifunctiontool
-	reqs = list(/obj/item/stack/sheet/iron = 2,
-				/obj/item/circuitmaterial/advanced = 1,
-				/obj/item/stack/cable_coil = 5)
-	time = 10 SECONDS
-	category = CAT_EQUIPMENT
 	crafting_flags = CRAFT_CHECK_DENSITY | CRAFT_MUST_BE_LEARNED

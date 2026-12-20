@@ -266,6 +266,7 @@
 	time = 10 SECONDS
 	category = CAT_WEAPON_RANGED
 	crafting_interface = CRAFTING_BENCH_WEAPONS
+	int_requirement = 12
 
 /datum/crafting_recipe/rebarxbowforced
 	name = "Forced Rebar Crossbow"
@@ -348,6 +349,7 @@
 	tool_behaviors = list(TOOL_WELDER)
 	category = CAT_WEAPON_MELEE
 	crafting_interface = CRAFTING_BENCH_WEAPONS | CRAFTING_BENCH_GENERAL
+	int_requirement = 6
 
 //Cheap basic weapon, though needs a crafting bench
 /datum/crafting_recipe/tireiron
@@ -383,8 +385,6 @@
 	category = CAT_WEAPON_MELEE
 	crafting_interface = CRAFTING_BENCH_WEAPONS
 
-///////////// must be learned stuff ////////////////////
-
 /datum/crafting_recipe/usp_frame
 	name = "USP Match Frame"
 	result = /obj/item/weaponcrafting/frame/usp
@@ -394,7 +394,10 @@
 	time = 10 SECONDS
 	category = CAT_WEAPON_RANGED
 	crafting_interface = CRAFTING_BENCH_WEAPONS
-	crafting_flags = CRAFT_CHECK_DENSITY | CRAFT_MUST_BE_LEARNED
+	crafting_flags = CRAFT_CHECK_DENSITY
+	int_requirement = 15
+
+///////////// must be learned stuff ////////////////////
 
 /datum/crafting_recipe/halflife_spear_fine
 	name = "Spear (Finely Made)"
