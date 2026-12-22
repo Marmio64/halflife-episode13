@@ -197,3 +197,13 @@
 	)
 	map_name = "citysquare_uprising"
 	key = "citysquare_freeman"
+
+/datum/lazy_template/deathmatch/cornucopia
+	name = "Cornucopia"
+	desc = "Everyone is a citizen with just a bag for storage. Rush to the middle to grab weapons, armor, and meds, or shrink to the corners and sides for meager loot."
+	max_players = 12
+	allowed_loadouts = list(
+		/datum/outfit/deathmatch_loadout/citizen_bag,
+	)
+	map_name = "cornucopia"
+	key = "cornucopia"

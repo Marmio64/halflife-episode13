@@ -455,6 +455,41 @@
 				/obj/item/clothing/head/helmet/halflife/military/weak/crafted
 				)
 
+//wide variety of weapons, meds, and armor
+/obj/effect/spawner/random/halflife/loot/deathmatch/cornucopia
+	name = "uprising cornucopia loot"
+
+	loot = list(
+				/obj/item/gun/ballistic/automatic/pistol/usp,
+				/obj/item/ammo_box/magazine/usp9mm,
+				/obj/item/gun/ballistic/automatic/mp7,
+				/obj/item/ammo_box/magazine/mp7,
+				/obj/item/gun/ballistic/shotgun/spas12,
+				/obj/item/storage/box/lethalshot/halflife,
+				/obj/item/gun/ballistic/revolver/coltpython,
+				/obj/item/ammo_box/colta357,
+				/obj/item/gun/ballistic/automatic/ak47,
+				/obj/item/ammo_box/magazine/ak47,
+				/obj/item/gun/ballistic/automatic/ar2/standardpin,
+				/obj/item/ammo_box/magazine/ar2,
+				/obj/item/fireaxe,
+				/obj/item/spear/halflife,
+				/obj/item/grenade/syndieminibomb/bouncer,
+				/obj/item/reagent_containers/hypospray/medipen/healthpen/chopchop,
+				/obj/item/reagent_containers/pill/patch/medkit,
+				/obj/item/reagent_containers/hypospray/medipen/healthpen,
+				/obj/item/clothing/suit/armor/halflife/kevlar/heavy,
+				/obj/item/clothing/suit/armor/rebel,
+				/obj/item/clothing/suit/armor/rebel/light/jacket,
+				/obj/item/clothing/suit/armor/rebel/light,
+				/obj/item/clothing/suit/armor/halflife/milvest,
+				/obj/item/clothing/head/helmet/halflife/military/polandcamo,
+				/obj/item/clothing/head/helmet/halflife/military/plf_veteran,
+				/obj/item/clothing/head/helmet/halflife/milhelm,
+				/obj/item/clothing/head/helmet/halflife/military
+				)
+
+
 /obj/effect/spawner/random/halflife/random_headcrab
 	name = "random headcrab"
 	icon = 'hl13/icons/effects/random_spawners.dmi'

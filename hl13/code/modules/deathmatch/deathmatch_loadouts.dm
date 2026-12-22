@@ -216,6 +216,13 @@
 	desc = "You're unarmed and angry. Find a weapon."
 	uniform = /obj/item/clothing/under/citizen
 
+/datum/outfit/deathmatch_loadout/citizen_bag
+	name = "Deathmatch: Citizen with Bag"
+	display_name = "Citizen"
+	desc = "You're unarmed and angry. Find a weapon."
+	uniform = /obj/item/clothing/under/citizen
+	back = /obj/item/storage/backpack/halflife/satchel
+
 //actually slightly worse armor and gun compared to a marine, but you get another nade
 /datum/outfit/deathmatch_loadout/conscript
 	name = "Deathmatch: Conscript Soldier"
