@@ -1,5 +1,5 @@
 /datum/crafting_recipe/substance
-	name = "Substance"
+	name = "Sporetamine"
 	result = /obj/item/reagent_containers/pill/patch/sporetamine
 	reqs = list(/obj/item/food/xen/xenspore = 1, /obj/item/cigarette/halflife = 2, /datum/reagent/fuel = 10)
 	time = 5 SECONDS

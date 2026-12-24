@@ -207,3 +207,13 @@
 	)
 	map_name = "cornucopia"
 	key = "cornucopia"
+
+/datum/lazy_template/deathmatch/murdercraft
+	name = "Murdercraft"
+	desc = "Everyone is a citizen with just a bag for storage. Grab loot from your area and craft the best equipment you can before you rush off to kill everyone else."
+	max_players = 4
+	allowed_loadouts = list(
+		/datum/outfit/deathmatch_loadout/citizen_bag,
+	)
+	map_name = "murdercraft"
+	key = "murdercraft"
