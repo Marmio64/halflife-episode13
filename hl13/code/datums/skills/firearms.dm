@@ -1,5 +1,5 @@
 /**
- * How good you are with shooting guns. Simply reduces spread for now.
+ * How good you are with shooting guns. Currently does nothing, use perception skill instead
  */
 /datum/skill/firearms
 	name = "Firearms"

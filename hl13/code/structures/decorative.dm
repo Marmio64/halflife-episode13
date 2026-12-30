@@ -33,6 +33,7 @@
 	user.visible_message(span_notice("[user] begins to sift through the [src] for usable pieces."), \
 		span_notice("You begin to dig through the [src] for some paper."))
 	if(do_after(user, 5 SECONDS, src))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
 		if(prob(60))
 			user.visible_message(span_notice("[user] gathers up the [src]."), \
 				span_notice("You gather up all the [src]."))
@@ -99,6 +100,7 @@
 	user.visible_message(span_notice("[user] begins to sift through the [src] for usable pieces."), \
 		span_notice("You begin to dig through the [src] for some cardboard."))
 	if(do_after(user, 5 SECONDS, src))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
 		if(prob(40))
 			user.visible_message(span_notice("[user] gathers up the [src]."), \
 				span_notice("You gather up all the [src]."))
@@ -121,6 +123,7 @@
 	user.visible_message(span_notice("[user] begins to sift through the [src] for usable pieces."), \
 		span_notice("You begin to dig through the [src] for some bricks."))
 	if(do_after(user, 5 SECONDS, src))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
 		if(prob(90)) // It's... bricks already already.
 			user.visible_message(span_notice("[user] gathers up the [src]."), \
 				span_notice("You gather up all the [src]."))
@@ -144,6 +147,7 @@
 	user.visible_message(span_notice("[user] begins to sift through the [src] for usable pieces."), \
 		span_notice("You begin to dig through the [src] for some wood."))
 	if(do_after(user, 5 SECONDS, src))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
 		if(prob(90)) // It's... scrap wood already.
 			user.visible_message(span_notice("[user] gathers up the [src]."), \
 				span_notice("You gather up all the [src]."))
@@ -304,7 +308,8 @@
 	user.visible_message(span_notice("[user] begins to search through the [src] for usable materials."), \
 		span_notice("You begin to search through [src] for some materials."))
 	if(do_after(user, 5 SECONDS, src))
-		if(prob(35))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
+		if(prob(35 + (user.mind?.get_skill_modifier(/datum/skill/scavenging, SKILL_VALUE_MODIFIER))))
 			user.visible_message(span_notice("[user] gathers up materials from the [src]."), \
 				span_notice("You gather up some materials from [src]."))
 			new /obj/item/stack/sheet/scrap_metal(loc, 1)
@@ -327,7 +332,8 @@
 	user.visible_message(span_notice("[user] begins to search through [src] for usable materials."), \
 		span_notice("You begin to search through [src] for some materials."))
 	if(do_after(user, 5 SECONDS, src))
-		if(prob(40))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
+		if(prob(40 + (user.mind?.get_skill_modifier(/datum/skill/scavenging, SKILL_VALUE_MODIFIER))))
 			user.visible_message(span_notice("[user] gathers up materials from the [src]."), \
 				span_notice("You gather up some materials from [src]."))
 			new /obj/item/stack/sheet/glass(loc, 1)
@@ -354,7 +360,8 @@
 	user.visible_message(span_notice("[user] begins to search through [src] for usable materials."), \
 		span_notice("You begin to search through [src] for some materials."))
 	if(do_after(user, 5 SECONDS, src))
-		if(prob(35))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
+		if(prob(35 + (user.mind?.get_skill_modifier(/datum/skill/scavenging, SKILL_VALUE_MODIFIER))))
 			user.visible_message(span_notice("[user] gathers up materials from [src]."), \
 				span_notice("You gather up some materials from [src]."))
 			new /obj/item/stack/sheet/scrap_metal(loc, 1)
@@ -386,6 +393,7 @@
 	user.visible_message(span_notice("[user] begins to search through the [src] for usable materials."), \
 		span_notice("You begin to search through [src] for some materials."))
 	if(do_after(user, 5 SECONDS, src))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
 		if(prob(35))
 			user.visible_message(span_notice("[user] gathers up materials from the [src]."), \
 				span_notice("You gather up some materials from [src]."))
@@ -409,6 +417,7 @@
 	user.visible_message(span_notice("[user] begins to search through [src] for usable materials."), \
 		span_notice("You begin to search through [src] for some materials."))
 	if(do_after(user, 5 SECONDS, src))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
 		if(prob(35))
 			user.visible_message(span_notice("[user] gathers up materials from [src]."), \
 				span_notice("You gather up some materials from [src]."))
@@ -436,10 +445,11 @@
 	user.visible_message(span_notice("[user] begins to search through [src] for usable materials."), \
 		span_notice("You begin to search through [src] for some materials."))
 	if(do_after(user, 5 SECONDS, src))
+		user.mind?.adjust_experience(/datum/skill/scavenging, 5)
 		if(prob(35))
 			user.visible_message(span_notice("[user] finds an intact bottle from [src]."), \
 				span_notice("You find an intact bottle from [src]."))
-			if(prob(90) || HAS_TRAIT(user, TRAIT_CURSED)) //bad luck people will NEVER get the full vodka bottle...
+			if(prob(90 - (user.mind?.get_skill_modifier(/datum/skill/scavenging, SKILL_VALUE_MODIFIER))) || HAS_TRAIT(user, TRAIT_CURSED)) //bad luck people will NEVER get the full vodka bottle...
 				new /obj/item/reagent_containers/cup/glass/bottle/vodka/empty(loc, 1)
 			else
 				new /obj/item/reagent_containers/cup/glass/bottle/vodka(loc, 1) //a small chance to get a full bottle!

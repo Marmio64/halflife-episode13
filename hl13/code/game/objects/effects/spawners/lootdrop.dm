@@ -296,6 +296,7 @@
 				/obj/item/storage/belt/pouch,
 				/obj/item/storage/wallet,
 				/obj/item/storage/halflife/suitcase,
+				/obj/item/storage/box/halflife/ration/ration,
 				/obj/item/lockpick,
 				/obj/item/clothing/under/citizen/refugee,
 				/obj/item/clothing/under/citizen/rebel,

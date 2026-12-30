@@ -1,6 +1,6 @@
 /datum/quirk/survivalist
 	name = "Survivalist"
-	desc = "Maybe you were once a refugee living in the outlands, or just had a lot of experience camping outdoors before the combine came to earth. Either way, you know a lot about surviving in the wilderness and can craft better makeshift weapons, create makeshift poultices and meals, forage more efficiently, and get a decent rest even without a bed."
+	desc = "Maybe you were once a refugee living in the outlands (maybe you still are one), or just had a lot of experience camping outdoors before the combine came to earth. Either way, you know a lot about surviving in the wilderness and can craft better makeshift weapons, create makeshift poultices and meals, forage more efficiently, and get a decent rest even without a bed."
 	icon = FA_ICON_FIRE
 	mob_trait = TRAIT_SURVIVALIST
 	value = 6

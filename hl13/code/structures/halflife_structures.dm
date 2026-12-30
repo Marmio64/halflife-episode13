@@ -406,6 +406,7 @@
 		playsound(loc, 'sound/items/weapons/slice.ogg', 50, TRUE, -1)
 		user.visible_message(span_notice("[user] starts cutting apart \the [src]."), span_notice("You start cutting apart \the [src]..."), span_hear("You hear the sound of fabric being cut."))
 		if(do_after(user, 5 SECONDS, target = src))
+			user.mind?.adjust_experience(/datum/skill/scavenging, 5)
 			to_chat(user, span_notice("You cut apart \the [src.name]."))
 			new /obj/item/stack/sheet/cloth(user.drop_location(), 3)
 			qdel(src)
@@ -954,6 +955,7 @@
 	weapon.play_tool_sound(src)
 	if(do_after(user, 15 SECONDS, target = src))
 		deconstruct(disassembled = TRUE)
+		user.mind?.adjust_experience(/datum/skill/scavenging, 50)
 		return TRUE
 
 /obj/structure/halflife/tv/deconstruct(disassembled = TRUE)
